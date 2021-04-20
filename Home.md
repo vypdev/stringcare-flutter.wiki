@@ -5,10 +5,13 @@
 <p align="center"><a href="https://landa-app.com/">Land-a dependency</a></p>
 <p align="center"><img width="10%" vspace="20" src="https://github.com/StringCare/AndroidLibrary/raw/develop/white.png"></p>
 
+Flutter plugin for encrypt/decrypt `String` and `Uint8List` objects easily with C++ code. 
 
-- Platforms supported: Android, iOS, MacOS, Windows
+| Language | Android | iOS | [Web](https://flutter.dev/web) | [macOS](https://flutter.dev/desktop) | [Windows](https://flutter.dev/desktop) | [Linux](https://flutter.dev/desktop) | [Fuchsia](https://fuchsia.dev/) |
+| :-------------: | :-------------:| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| Status | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :gear: [WIP] | ❌ |
+| Language | C++ | C++ | Dart | C++ | C++ | C++ | |
 
-This is a Flutter plugin for encrypt/decrypt `String` and `Uint8List` objects easily with C++ code. 
 
 Only `ffi` and `crypto` dependencies are used.
 
