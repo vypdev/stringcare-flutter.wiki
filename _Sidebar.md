@@ -3,3 +3,5 @@
 #### [Setup](https://github.com/StringCare/stringcare/wiki/Setup)
 
 #### [String Usage](https://github.com/StringCare/stringcare/wiki/String-Usage)
+
+#### [Uint8List Usage](https://github.com/StringCare/stringcare/wiki/Uint8List-Usage)
