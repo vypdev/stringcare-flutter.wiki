@@ -18,7 +18,7 @@ Flutter plugin for encrypt/decrypt `String` and `Uint8List` objects easily with 
 
 |  | Android | iOS | [Web](https://flutter.dev/web) | [macOS](https://flutter.dev/desktop) | [Windows](https://flutter.dev/desktop) | [Linux](https://flutter.dev/desktop) | [Fuchsia](https://fuchsia.dev/) |
 | :-------------: | :-------------:| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| Status | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :gear: [WIP] | ❌ |
+| Status | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | ❌ |
 | Language | C++ | C++ | Dart | C++ | C++ | C++ | |
 
 
@@ -33,5 +33,7 @@ Only `ffi` and `crypto` dependencies are used.
 <p align="center"><img width="80%" vspace="10" src="https://github.com/StringCare/stringcare/raw/master/images/macos_sample.png"></p>
 
 <p align="center"><img width="80%" vspace="10" src="https://github.com/StringCare/stringcare/raw/master/images/windows_sample.png"></p>
+
+<p align="center"><img width="80%" vspace="10" src="https://github.com/StringCare/stringcare/raw/master/images/linux_sample.png"></p>
 
 
