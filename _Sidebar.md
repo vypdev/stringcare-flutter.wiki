@@ -8,3 +8,4 @@
 
 #### [i18n](https://github.com/StringCare/stringcare/wiki/i18n)
 
+#### [Assets](https://github.com/StringCare/stringcare/wiki/Assets)
