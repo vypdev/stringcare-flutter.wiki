@@ -18,9 +18,13 @@ root
 
 ```yaml
 stringcare:
-  assets_path: "assets"                    # obfuscated langs path
-  assets_base_path: "assets_base"          # original langs path
-  assets_reveal_test_path: "assets_test"   # test reveal langs path (only needed for testing)
+  assets:
+    obfuscated: "assets"     # obfuscated assets path
+    original: "assets_base"  # original assets path
+    test: "assets_test"      # test reveal assets path (only needed for testing)
+  resources:
+    class_name: "R"           # R class for accessing resources
+    class_dir: "lib"          # R class directory
 
 flutter:
   assets:
@@ -51,16 +55,10 @@ void initState() {
   initImageState();
 }
 
-Future<void> initImageState() async {
-  rootBundle.load('assets/voyager.jpeg').then((value) {
-    var list = value.buffer.asUint8List();
-    var revealed = Stringcare.revealData(list);
-
-    if (!mounted) return;
-
-    setState(() {
-      image = revealed;
-    });
+void initImageState() async {
+  var data = await Stringcare.revealAsset(R.assets.images_voyager_jpeg);
+  setState(() {
+    image = data;
   });
 }
 ```
