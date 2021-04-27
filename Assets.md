@@ -47,6 +47,9 @@ flutter pub run stringcare:reveal
 Sample revealing image assets:
 
 ```dart
+import 'package:stringcare/stringcare.dart';
+import 'r.dart';
+
 Uint8List image;
 
 @override
