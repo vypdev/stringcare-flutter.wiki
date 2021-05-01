@@ -1,4 +1,4 @@
-#### Simple
+### Simple Usage
 
 ```dart
 var file = File("file/path");
@@ -24,7 +24,7 @@ var revealed = obfuscated.revealData();
 file.writeAsBytesSync(revealed);
 ```
 
-#### With extra keys
+### With extra keys
 ```dart
 String p1 = "dsgfjkbndsgfbldsgbdjns";
 String p2 = "sfvsfdgvsdfvsfdvsfvsrf";
