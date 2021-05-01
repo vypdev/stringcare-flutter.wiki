@@ -27,6 +27,8 @@ String revealed = Stringcare.revealWith([p1, p3, p2], obfuscated);
 print(revealed); // prints "hello there 😀"
 ```
 
+With extensions:
+
 ```dart
 var p1 = "dsgfjkbndsgfbldsgbdjns";
 var p2 = "sfvsfdgvsdfvsfdvsfvsrf";
