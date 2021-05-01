@@ -42,49 +42,47 @@ Once the obfuscated assets files are generated, you can test the reveal:
 flutter pub run stringcare:reveal
 ```
 
-#### Code Configuration
+#### Simple Usage
 
 Sample revealing image assets:
 
 ```dart
-import 'package:stringcare/stringcare.dart';
-import 'r.dart';
+var data = await Stringcare.revealAsset(R.assets.images_voyager_jpeg);
+```
 
-Uint8List image;
+#### Assets Images Usage
 
+As widget:
+
+```dart
 @override
-void initState() {
-  super.initState();
-  initImageState();
-}
-
-void initImageState() async {
-  var data = await Stringcare.revealAsset(R.assets.images_voyager_jpeg);
-  setState(() {
-    image = data;
-  });
+Widget build(BuildContext context) {
+  return Scaffold(
+    body: ScImageAsset(
+       name: R.assets.images_voyager_jpeg,
+       height: 400,
+       width: 400,
+    ),
+  );
 }
 ```
 
-Load the image when Uint8List is ready:
+As `Image Provider`:
 
 ```dart
 @override
 Widget build(BuildContext context) {
   return Scaffold(
     body: Container(
-      padding: EdgeInsets.all(15),
-      child: Column(
-        children: [
-          if (image != null)
-            Image(
-                width: 400,
-                height: 400,
-                image: MemoryImage(image),
-                fit: BoxFit.fitHeight),
-        ],
+      decoration: BoxDecoration(
+        image: DecorationImage(
+          fit: BoxFit.none,
+          image: ScAssetImageProvider(R.assets.images_voyager_jpeg),
+          repeat: ImageRepeat.repeat
+        )
       ),
-    ),
+      child: Text("Voyager")
+    )
   );
 }
 ```
