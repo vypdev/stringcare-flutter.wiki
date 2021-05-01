@@ -44,15 +44,15 @@ flutter pub run stringcare:reveal
 
 #### Simple Usage
 
-Sample revealing image assets:
+Sample revealing any asset file:
 
 ```dart
-var data = await Stringcare.revealAsset(R.assets.images_voyager_jpeg);
+Uint8List data = await Stringcare.revealAsset(R.assets.images_voyager_jpeg);
 ```
 
 #### Assets Images Usage
 
-As widget:
+Sample using the asset image widget:
 
 ```dart
 @override
@@ -67,7 +67,7 @@ Widget build(BuildContext context) {
 }
 ```
 
-As `Image Provider`:
+Sample using the asset image provider:
 
 ```dart
 @override
