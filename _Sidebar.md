@@ -8,4 +8,12 @@
 
 #### [i18n](https://github.com/StringCare/stringcare/wiki/i18n)
 
+[- Project Configuration](https://github.com/StringCare/stringcare/wiki/i18n#project-configuration)
+
+[- Locales](https://github.com/StringCare/stringcare/wiki/i18n#locales)
+
+[- I18n Configuration](https://github.com/StringCare/stringcare/wiki/i18n#i18n-configuration)
+
+[- Usage](https://github.com/StringCare/stringcare/wiki/i18n#usage)
+
 #### [Assets](https://github.com/StringCare/stringcare/wiki/Assets)
