@@ -1,6 +1,6 @@
 Stringcare can obfuscate your assets files. Include any asset file you need:
 
-#### Project Configuration
+### Project Configuration
 
 ```
 root
