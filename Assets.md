@@ -42,7 +42,7 @@ Once the obfuscated assets files are generated, you can test the reveal:
 flutter pub run stringcare:reveal
 ```
 
-#### Simple Usage
+### Simple Usage
 
 Sample revealing any asset file:
 
@@ -50,7 +50,13 @@ Sample revealing any asset file:
 Uint8List data = await Stringcare.revealAsset(R.assets.images_voyager_jpeg);
 ```
 
-#### Assets Images Usage
+With extensions:
+
+```dart
+var data = await R.assets.images_voyager_jpeg.revealAsset();
+```
+
+### Assets Images Usage
 
 Sample using the asset image widget:
 
