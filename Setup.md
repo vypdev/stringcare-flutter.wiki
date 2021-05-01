@@ -5,7 +5,7 @@ Due to some limitations when adding the C++ file to the iOS and macOS runner tar
 
 > Make your repository private.
 
-#### Prepare your private repository
+### Prepare your private repository
 
 Prepare your empty private repository. For example:
 
@@ -40,7 +40,7 @@ dependencies:
 
 > Since Flutter 2, I noticed dangerous problems when indexing the project after adding the local dependency by `path: ../whatever`. That's why I recommend to implement the plugin by `git: url: https://..`.
 
-#### iOS and macOS setup
+### iOS and macOS setup
 
 Add the C++ file to the `Runner` targets.
 
@@ -54,7 +54,7 @@ If XCode ask for include the `Runner-Bridging-Header.h` file to the project, do 
 
 ![setup](https://github.com/StringCare/stringcare/raw/master/images/ios_macos_setup.png?raw=true)
 
-#### Key setup
+### Key setup
 
 This is the default key used when no extra keys are provided.
 Implement your own key by changing the `pd` value:
