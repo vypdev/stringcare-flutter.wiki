@@ -1,4 +1,4 @@
-#### Simple
+### Simple Usage
 
 ```dart
 String obfuscated = Stringcare.obfuscate("hello there 😀");
@@ -15,7 +15,7 @@ var revealed = obfuscated.reveal();
 print(revealed); // prints "hello there 😀"
 ```
 
-#### With extra keys
+### With extra keys
 ```dart
 String p1 = "dsgfjkbndsgfbldsgbdjns";
 String p2 = "sfvsfdgvsdfvsfdvsfvsrf";
