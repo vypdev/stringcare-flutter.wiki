@@ -2,9 +2,25 @@
 
 #### [Setup](https://github.com/StringCare/stringcare/wiki/Setup)
 
+[- Prepare your private repository](https://github.com/StringCare/stringcare/wiki/Setup#prepare-your-private-repository)
+
+[- iOS macOS Setup](https://github.com/StringCare/stringcare/wiki/Setup#ios-and-macos-setup)
+
+[- Key Setup](https://github.com/StringCare/stringcare/wiki/Setup#key-setup)
+
+[- Finish The Setup](https://github.com/StringCare/stringcare/wiki/Setup#finish-the-setup)
+
 #### [String Usage](https://github.com/StringCare/stringcare/wiki/String-Usage)
 
+[- Simple Usage](https://github.com/StringCare/stringcare/wiki/String-Usage#simple-usage)
+
+[- With Extra Keys](https://github.com/StringCare/stringcare/wiki/String-Usage#with-extra-keys)
+
 #### [Uint8List Usage](https://github.com/StringCare/stringcare/wiki/Uint8List-Usage)
+
+[- Simple Usage](https://github.com/StringCare/stringcare/wiki/Uint8List-Usage#simple-usage)
+
+[- With Extra Keys](https://github.com/StringCare/stringcare/wiki/Uint8List-Usage#with-extra-keys)
 
 #### [i18n](https://github.com/StringCare/stringcare/wiki/i18n)
 
