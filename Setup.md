@@ -57,6 +57,7 @@ If XCode ask for include the `Runner-Bridging-Header.h` file to the project, do 
 ### Key setup
 
 This is the default key used when no extra keys are provided.
+
 Implement your own key by changing the `pd` value:
 
 > stringcare/ios/Classes/stringcare.cpp
@@ -65,7 +66,15 @@ Implement your own key by changing the `pd` value:
 std::string pd = "your_pasword";
 ```
 
-> Feel free to change anything you want in this C++ file. I recommend you to change the numeric values of the `sign` method in this file.
+Do the same in the Dart file:
+
+> stringcare/lib/src/compile/c_aproximation.dart
+
+```dart
+String pd = "your_pasword";
+```
+
+> Feel free to change anything you want in those files (C++ and Dart). I recommend you change the numeric values of the `sign` method in those files.
 
 ### Finish the setup
 
