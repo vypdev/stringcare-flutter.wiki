@@ -39,3 +39,6 @@
 [- Simple Usage](https://github.com/StringCare/stringcare/wiki/Assets#simple-usage)
 
 [- Assets Images Usage](https://github.com/StringCare/stringcare/wiki/Assets#assets-images-usage)
+
+[- Svg Assets Images Usage](https://github.com/StringCare/stringcare/wiki/Assets#svg-assets-images-usage)
+
