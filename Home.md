@@ -4,19 +4,6 @@
 <h2 align="center" style="margin-bottom:30px" vspace="20">Stringcare for Flutter</h2>
 <p align="center"><a href="https://landa-app.com/">Land-a dependency</a></p>
 
-#### [Home](https://github.com/StringCare/stringcare/wiki)
-
-#### [Setup](https://github.com/StringCare/stringcare/wiki/Setup)
-
-#### [String Usage](https://github.com/StringCare/stringcare/wiki/String-Usage)
-
-#### [Uint8List Usage](https://github.com/StringCare/stringcare/wiki/Uint8List-Usage)
-
-#### [i18n](https://github.com/StringCare/stringcare/wiki/i18n)
-
-#### [Assets](https://github.com/StringCare/stringcare/wiki/Assets)
-
------
 
 Flutter plugin for encrypt/decrypt `String` and `Uint8List` objects easily with C++ code. 
 
@@ -25,8 +12,25 @@ Flutter plugin for encrypt/decrypt `String` and `Uint8List` objects easily with 
 | Status | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | ❌ |
 | Language | C++ | C++ | Dart | C++ | C++ | C++ | |
 
+-----
 
-Only `path`, `yaml`, `ffi` and `crypto` dependencies are used.
+Simplify the way you work with secured resources, Strings and Uint8List objects:
+
+```dart
+"my_secret".obfuscate();
+```
+
+`en.json`
+
+```json
+{
+  "hello_there": "Hello there!"
+}
+```
+
+```dart
+R.strings.hello_there.on(context);
+```
 
 -----
 
