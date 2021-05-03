@@ -92,3 +92,20 @@ Widget build(BuildContext context) {
   );
 }
 ```
+
+### Svg Assets Images Usage
+
+This widget works with `flutter_svg` package. It is like calling `SvgPicture.memory()` but first revealing the asset.
+
+```dart
+@override
+Widget build(BuildContext context) {
+  return Scaffold(
+    body: ScSvg(
+      R.assets.images_coding_svg,
+      aspectRatio: 628 / 339,
+    ),
+  );
+}
+```
+
