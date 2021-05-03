@@ -101,10 +101,7 @@ This widget works with `flutter_svg` package. It is like calling `SvgPicture.mem
 @override
 Widget build(BuildContext context) {
   return Scaffold(
-    body: ScSvg(
-      R.assets.images_coding_svg,
-      aspectRatio: 628 / 339,
-    ),
+    body: ScSvg(R.assets.images_coding_svg)
   );
 }
 ```
