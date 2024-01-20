@@ -2,7 +2,7 @@
 
 ```yaml
 dependencies:
-  stringcare: ^0.1.0                            # android   ios   linux   macos   web   windows
+  stringcare: ^0.1.1                            # android   ios   linux   macos   web   windows
 ```
 
 Due to some limitations when adding the C++ file to the iOS and macOS runner targets you need to clone the repository.
